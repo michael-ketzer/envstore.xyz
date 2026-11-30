@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@envstore/config": "workspace:*",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@typescript/native": "npm:typescript@^7.0.2",
     "react": "^19.3.1",
